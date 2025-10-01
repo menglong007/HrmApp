@@ -1,0 +1,13 @@
+{
+  "part_of_day": [
+    "Morning",
+    "Afternoon",
+    "Full Day",
+    "Time"
+  ],
+  "type_of_leave": [
+    "Annual Leave",
+    "Permission (Unpaid)"
+  ],
+  "APP_ID": "77eab0be-a81a-4373-abc1-0d99f97e405a"
+}

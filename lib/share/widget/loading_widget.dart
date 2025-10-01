@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+import 'package:hrm_system/xcore.dart';
+import 'package:loading_animation_widget/loading_animation_widget.dart';
+
+class LoadingWidget extends StatelessWidget {
+  const LoadingWidget({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      child: Center(
+        child: LoadingAnimationWidget.stretchedDots(
+          size: kIconSize * 1.4,
+          color: kPrimaryColor,
+        ),
+      ),
+    );
+  }
+}
